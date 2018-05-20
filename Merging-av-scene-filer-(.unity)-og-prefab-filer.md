@@ -1,5 +1,3 @@
-## Merging av scene-filer (.unity) og prefab-filer
-
 Forutsetter at du har installert Git og helst også KDiff3, som kan gjøres gjennom [Git Extensions](https://gitextensions.github.io)-installeren, hvor du kan krysse av for å installere Git og KDiff3. Kan gjerne installeres i tillegg til [GitHub Desktop](https://desktop.github.com).
 
 Evt. link for å installere dem for seg: [Git](https://git-scm.com/downloads) og [KDiff3](https://sourceforge.net/projects/kdiff3/files/latest/download?source=files).
